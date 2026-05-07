@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Login / Signup</title>
+  <link rel="stylesheet" href="auth.css">
+</head>
+<body>
+
+<div class="container">
+
+  <!-- LOGIN -->
+  <div id="loginBox" class="box">
+    <h2>Login</h2>
+
+    <input type="text" id="loginEmail" placeholder="Email">
+    <input type="password" id="loginPassword" placeholder="Password">
+
+    <button onclick="login()">Login</button>
+
+    <p onclick="showSignup()">Don't have an account? Signup</p>
+  </div>
+
+  <!-- SIGNUP -->
+  <div id="signupBox" class="box hidden">
+    <h2>Signup</h2>
+
+    <input type="text" id="signupName" placeholder="Name">
+    <input type="text" id="signupEmail" placeholder="Email">
+    <input type="password" id="signupPassword" placeholder="Password">
+
+    <button onclick="signup()">Signup</button>
+
+    <p onclick="showLogin()">Already have an account? Login</p>
+  </div>
+
+</div>
+
+<script src="auth.js"></script>
+</body>
+</html>

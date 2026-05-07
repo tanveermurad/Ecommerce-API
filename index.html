@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Products</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="header">
+
+  <!-- Logo -->
+  <div class="logo">OLX</div>
+
+  <!-- Location -->
+  <div class="location">
+      <span>📍</span>
+      <input type="text" placeholder="Pakistan">
+  </div>
+
+  <!-- Search -->
+  <div class="search-box">
+      <input type="text"  id="searchInput" placeholder="Find Cars, Mobile Phones and more...">
+      <button onclick="handleSearch()">🔍</button>  </div>
+
+  <!-- Right side -->
+  <div class="actions">
+      <div class="login"><a href="LOGIN.HTML">login</a></div>
+      <div class="sell-btn"><a href="sell.html">+ SELL</a></div>
+  </div>
+  
+</header>
+<br>
+<br>
+<div style="text-align:center; margin:20px;">
+  <select id="sortOption" onchange="sortProducts()">
+    <option value="">Sort By</option>
+    <option value="low">Price: Low to High</option>
+    <option value="high">Price: High to Low</option>
+    <option value="az">Title A–Z</option>
+  </select>
+</div>
+<div id="productContainer" class="container"></div>
+<footer class="footer">
+  <div class="footer-container">
+
+    <!-- Column 1 -->
+    <div class="footer-col">
+      <h3>POPULAR CATEGORIES</h3>
+      <p>Cars</p>
+      <p>Flats for rent</p>
+      <p>Mobile Phones</p>
+      <p>Jobs</p>
+    </div>
+
+    <!-- Column 2 -->
+    <div class="footer-col">
+      <h3>TRENDING SEARCHES</h3>
+      <p>Bikes</p>
+      <p>Watches</p>
+      <p>Books</p>
+      <p>Dogs</p>
+    </div>
+
+    <!-- Column 3 -->
+    <div class="footer-col">
+      <h3>ABOUT US</h3>
+      <p>About Company</p>
+      <p>Careers</p>
+      <p>Contact Us</p>
+      <p>Privacy Policy</p>
+    </div>
+
+    <!-- Column 4 -->
+    <div class="footer-col">
+      <h3>FOLLOW US</h3>
+      <div class="social-icons">
+        <span>📘</span>
+        <span>📸</span>
+        <span>🐦</span>
+        <span>▶️</span>
+      </div>
+    </div>
+
+  </div>
+
+  <div class="footer-bottom">
+    <p>© 2026 OLX Clone by Tanveer | All Rights Reserved</p>
+  </div>
+</footer>
+<script src="app.js"></script>
+
+</body>
+</html>

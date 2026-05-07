@@ -1,0 +1,109 @@
+/* FORM */
+.form {
+  max-width: 400px;
+  margin: 30px auto;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.form input,
+.form textarea {
+  padding: 10px;
+  border: 1px solid #ccc;
+  border-radius: 5px;
+}
+
+.form button {
+  padding: 10px;
+  background: #002f34;
+  color: white;
+  border: none;
+  cursor: pointer;
+}
+
+.form-title {
+  text-align: center;
+  margin-top: 20px;
+}
+
+/* Ads Container */
+#myAds {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+    justify-content: center;
+    padding: 20px;
+  }
+  
+  /* Ad Card */
+  .ad-card {
+    width: 260px;
+    background: #fff;
+    border-radius: 12px;
+    overflow: hidden;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+    transition: 0.3s;
+  }
+  
+  .ad-card:hover {
+    transform: translateY(-5px);
+  }
+  
+  /* Image */
+  .ad-card img {
+    width: 100%;
+    height: 180px;
+    object-fit: cover;
+  }
+  
+  /* Content */
+  .ad-content {
+    padding: 12px;
+  }
+  
+  .ad-title {
+    font-size: 16px;
+    font-weight: bold;
+  }
+  
+  .ad-price {
+    color: green;
+    font-weight: bold;
+    margin-top: 5px;
+  }
+  
+  .ad-category {
+    font-size: 13px;
+    color: gray;
+  }
+  
+  .ad-desc {
+    font-size: 12px;
+    margin-top: 5px;
+  }
+  
+  /* Buttons */
+  .ad-actions {
+    display: flex;
+    justify-content: space-between;
+    margin-top: 10px;
+  }
+  
+  .delete-btn {
+    background: red;
+    color: white;
+    border: none;
+    padding: 5px 10px;
+    border-radius: 5px;
+    cursor: pointer;
+  }
+  
+  .edit-btn {
+    background: #002f34;
+    color: white;
+    border: none;
+    padding: 5px 10px;
+    border-radius: 5px;
+    cursor: pointer;
+  }

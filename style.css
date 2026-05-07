@@ -1,0 +1,321 @@
+body {
+    font-family: Arial, sans-serif;
+    background: #f4f4f4;
+    margin: 0;
+    padding: 20px;
+  }
+
+
+/* Header */
+.header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 10px 40px;
+    background-color: #f7f8f8;
+    border-bottom: 1px solid #ddd;
+}
+
+/* Logo */
+.logo {
+    font-size: 28px;
+    font-weight: bold;
+    color: #002f34;
+}
+
+/* Location */
+.location {
+    display: flex;
+    align-items: center;
+    border: 2px solid #002f34;
+    border-radius: 5px;
+    padding: 8px;
+    margin-left: 20px;
+}
+
+.location input {
+    border: none;
+    outline: none;
+    width: 120px;
+}
+
+/* Search */
+.search-box {
+    display: flex;
+    flex: 1;
+    margin: 0 20px;
+}
+
+.search-box input {
+    width: 100%;
+    padding: 10px;
+    border: 2px solid #002f34;
+    border-right: none;
+    border-radius: 5px 0 0 5px;
+    outline: none;
+}
+
+.search-box button {
+    padding: 10px 20px;
+    background-color: #002f34;
+    color: white;
+    border: none;
+    border-radius: 0 5px 5px 0;
+    cursor: pointer;
+}
+
+/* Actions */
+.actions {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+}
+
+.login {
+    font-weight: bold;
+    color: #002f34;
+    cursor: pointer;
+}
+
+/* Sell Button */
+.sell-btn {
+    border: 3px solid;
+    border-image: linear-gradient(to right, #ffce32, #23e5db) 1;
+    padding: 8px 18px;
+    border-radius: 30px;
+    font-weight: bold;
+    cursor: pointer;
+}
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background: #f2f2f2;
+}
+
+/* Header */
+.header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 10px 40px;
+  background: #f7f8f8;
+  border-bottom: 1px solid #ddd;
+}
+
+.logo {
+  font-size: 28px;
+  font-weight: bold;
+  color: #002f34;
+}
+
+.location {
+  display: flex;
+  align-items: center;
+  border: 2px solid #002f34;
+  padding: 6px;
+  border-radius: 5px;
+}
+
+.location input {
+  border: none;
+  outline: none;
+}
+
+.search-box {
+  display: flex;
+  flex: 1;
+  margin: 0 20px;
+}
+
+.search-box input {
+  width: 100%;
+  padding: 10px;
+  border: 2px solid #002f34;
+  border-right: none;
+}
+
+.search-box button {
+  padding: 10px;
+  background: #002f34;
+  color: white;
+  border: none;
+  cursor: pointer;
+}
+
+.actions {
+  display: flex;
+  gap: 15px;
+}
+
+.sell-btn {
+  border: 2px solid;
+  border-image: linear-gradient(to right, #ffce32, #23e5db) 1;
+  padding: 6px 12px;
+  border-radius: 20px;
+  cursor: pointer;
+}
+
+/* FLEXBOX PRODUCT GRID */
+.container {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 20px;
+  padding: 20px;
+  justify-content: center;
+}
+
+/* CARD */
+.card {
+  flex: 1 1 250px;
+  max-width: 280px;
+  background: #fff;
+  border-radius: 12px;
+  overflow: hidden;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+  transition: 0.3s;
+}
+
+.card:hover {
+  transform: translateY(-5px);
+}
+
+.card img {
+  width: 100%;
+  height: 180px;
+  object-fit: cover;
+}
+
+.card-content {
+  padding: 15px;
+}
+
+.title {
+  font-size: 16px;
+  font-weight: bold;
+}
+
+.brand {
+  font-size: 13px;
+  color: gray;
+}
+
+.price {
+  color: green;
+  font-weight: bold;
+  margin-top: 5px;
+}
+
+.rating {
+  color: orange;
+  font-size: 14px;
+}
+
+.stock {
+  font-size: 12px;
+}
+
+.btn {
+  display: block;
+  margin-top: 10px;
+  text-align: center;
+  padding: 8px;
+  background: black;
+  color: white;
+  text-decoration: none;
+  border-radius: 5px;
+}
+
+  .detail-container {
+    max-width: 900px;
+    margin: 50px auto;
+    background: #fff;
+    padding: 20px;
+    display: flex;
+    gap: 20px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+    border-radius: 10px;
+  }
+  
+  .detail-container img {
+    width: 300px;
+    border-radius: 10px;
+  }
+  
+  .details {
+    flex: 1;
+  }
+  
+  .details h2 {
+    margin-bottom: 10px;
+  }
+  
+  .price {
+    color: green;
+    font-size: 20px;
+    font-weight: bold;
+  }
+  
+  .rating {
+    color: orange;
+  }
+  
+  .desc {
+    margin: 15px 0;
+  }
+  
+  .btn {
+    padding: 10px 15px;
+    background: black;
+    color: white;
+    border: none;
+    border-radius: 5px;
+  }
+
+  .footer {
+    background: #f7f8f9;
+    margin-top: 50px;
+    border-top: 1px solid #ddd;
+  }
+  
+  .footer-container {
+    display: flex;
+    justify-content: space-around;
+    padding: 30px 20px;
+    flex-wrap: wrap;
+  }
+  
+  .footer-col {
+    min-width: 200px;
+    margin: 10px;
+  }
+  
+  .footer-col h3 {
+    font-size: 14px;
+    margin-bottom: 10px;
+    color: #002f34;
+  }
+  
+  .footer-col p {
+    font-size: 13px;
+    color: #555;
+    margin: 5px 0;
+    cursor: pointer;
+  }
+  
+  .footer-col p:hover {
+    color: #000;
+  }
+  
+  .social-icons span {
+    font-size: 20px;
+    margin-right: 10px;
+    cursor: pointer;
+  }
+  
+  .footer-bottom {
+    background: #002f34;
+    color: white;
+    text-align: center;
+    padding: 10px;
+    font-size: 13px;
+  }

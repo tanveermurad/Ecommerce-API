@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Sell Product</title>
+  <link rel="stylesheet" href="sell.css">
+</head>
+<body>
+
+<h2 class="form-title">Post Your Ad</h2>
+
+<form id="sellForm" class="form">
+
+  <input type="text" id="title" placeholder="Product Title" required>
+
+  <input type="number" id="price" placeholder="Price" required>
+
+  <input type="text" id="category" placeholder="Category" required>
+
+  <input type="text" id="image" placeholder="Image URL" required>
+
+  <textarea id="description" placeholder="Description" required></textarea>
+
+  <button type="submit">Post Ad</button>
+
+</form>
+
+<hr>
+
+<h2>My Ads</h2>
+<div id="myAds" class="container"></div>
+
+<script src="sell.js"></script>
+
+</body>
+</html>
